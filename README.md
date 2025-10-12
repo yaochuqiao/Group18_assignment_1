@@ -178,3 +178,12 @@ git merge branch-that-you-wanna-pull
 ```
 After you've done your edit
 Add, commit, and push
+## How to use the code
+Use main.py and switch the question name
+'''
+if __name__ == "__main__":
+    question = "1c"   # switch between "1a", "1b", "1c"
+'''
+to run the optimisation model for each question.
+
+The implemented code to analyze question v in each section are under /src/utils, the results are saved in /src/output.
